@@ -1,3 +1,4 @@
+#include <WiFi.h>
 #include <WebServer.h>
 #include "web_interface.h"
 #include "definitions.h"
