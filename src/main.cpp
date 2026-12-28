@@ -15,10 +15,10 @@ void setup() {
   pinMode(LED, OUTPUT);
 #endif
 
-  WiFi.mode(WIFI_MODE_AP);
+  WiFi.mode(WIFI_MODE_APSTA);
+  start_web_interface();
   WiFi.softAP("SAMSUNG S24", "Kod3x_Kinetix");
 
-  start_web_interface();
 }
 
 void loop() {
