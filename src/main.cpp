@@ -16,7 +16,7 @@ void setup() {
 #endif
 
   WiFi.mode(WIFI_MODE_AP);
-  WiFi.softAP(AP_SSID, AP_PASS);
+  WiFi.softAP(SAMSUNG S24, Kod3x);
 
   start_web_interface();
 }
