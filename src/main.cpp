@@ -16,7 +16,7 @@ void setup() {
 #endif
 
   WiFi.mode(WIFI_MODE_AP);
-  WiFi.softAP(SAMSUNG S24, Kod3x_Kinetix);
+  WiFi.softAP("SAMSUNG S24", "Kod3x_Kinetix");
 
   start_web_interface();
 }
