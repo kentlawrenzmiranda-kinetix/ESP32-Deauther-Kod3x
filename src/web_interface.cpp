@@ -27,14 +27,14 @@ void handle_root() {
         body {
             font-family: Arial, sans-serif;
             line-height: 1.6;
-            color: #333;
+            color: #E5E9E5;
             max-width: 800px;
             margin: 0 auto;
             padding: 20px;
-            background-color: #f4f4f4;
+            background-color: #0B1711;
         }
         h1, h2 {
-            color: #2c3e50;
+            color: #D7B65C;
         }
         table {
             width: 100%;
@@ -47,14 +47,14 @@ void handle_root() {
             border-bottom: 1px solid #ddd;
         }
         th {
-            background-color: #3498db;
-            color: white;
+            background-color: #1B3023;
+            color: #D7B65C;
         }
         tr:nth-child(even) {
-            background-color: #f2f2f2;
+            background-color: #19291F;
         }
         form {
-            background-color: white;
+            background-color: #14231A;
             padding: 20px;
             border-radius: 5px;
             box-shadow: 0 2px 5px rgba(0,0,0,0.1);
@@ -64,18 +64,18 @@ void handle_root() {
             width: 100%;
             padding: 10px;
             margin-bottom: 10px;
-            border: 1px solid #ddd;
+            border: 1px solid #294333;
             border-radius: 4px;
         }
         input[type="submit"] {
-            background-color: #3498db;
-            color: white;
+            background-color: #D7B65C;
+            color: #0B1711;
             border: none;
             cursor: pointer;
             transition: background-color 0.3s;
         }
         input[type="submit"]:hover {
-            background-color: #2980b9;
+            background-color: #54BD83;
         }
     </style>
 </head>
